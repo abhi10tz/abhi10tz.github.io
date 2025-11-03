@@ -1,0 +1,28 @@
+body
+{
+    background-color: #121212;
+    color: white;
+    font-family: monospace;
+}
+h1
+{
+    color: plum;
+    font-weight: bold;
+}
+div
+{
+    text-align: center;
+
+}
+.large
+{
+    font-size: 100px;
+}
+.medium
+{
+    font-size: 60px;
+}
+.small
+{
+    font-size: 40px;
+}
